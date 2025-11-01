@@ -35,12 +35,6 @@ Install the required dependencies:
 pip install pandas numpy matplotlib seaborn scikit-learn xgboost lightgbm joblib jupyter
 ```
 
-Or install using requirements:
-
-```bash
-pip install -r requirements.txt
-```
-
 ## 💻 Usage
 
 1. Clone this repository:
@@ -63,8 +57,7 @@ Cars/
 │
 ├── cars.ipynb                                  # Main Jupyter notebook with analysis
 ├── Electric_Vehicle_Population_Data (2).csv   # Dataset
-├── output.png                                  # Visualization outputs
-├── output1.png to output13.png                # Additional visualizations
+├── output.png, output1.png, output2.png, etc. # Visualization outputs (13 files)
 └── README.md                                   # Project documentation
 ```
 
@@ -129,7 +122,7 @@ The project generates multiple visualizations including:
 - Feature importance plots
 - Model performance comparisons
 
-All visualizations are saved as PNG files (output.png through output13.png).
+All visualizations are saved as PNG files (output.png, output1.png through output11.png, and output13.png).
 
 ## 🛠️ Technologies Used
 
